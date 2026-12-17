@@ -5,6 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home - Brick Hotel</title>
     <link rel="stylesheet" href="home_style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.30/dist/lenis.css" />
+
+    <script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
+
+    <script>
+      const lenis = new Lenis({
+        autoRaf: true,
+        lerp: 0.03,
+        smoothWheel: true,
+        wheelMultiplier: 0.8,
+        anchors: true
+      });
+    </script>
   </head>
   <body>
 
@@ -18,9 +31,9 @@
         />
       </div>
       <div class="nav">
-        <a href="#">Home</a>
-        <a href="#">Rooms</a>
-        <a href="#">Experience</a>
+        <a href="home.html">Home</a>
+        <a href="hotel.html">Rooms</a>
+        <a href="experience.html">Experience</a>
         <a href="#" class="gants">About Us</a>
       </div>
     </div>
@@ -147,9 +160,9 @@
          <h1 class="footer-title">BRICK Hotel</h1>
          <p class="footer-tagline">A quieter kind of luxury.</p>
          <nav class="footer-nav" aria-label="Footer navigation">
-           <a href="#">Home</a>
-           <a href="#">Rooms</a>
-           <a href="#">Experience</a>
+           <a href="home.html">Home</a>
+           <a href="hotel.html">Rooms</a>
+           <a href="experience.html">Experience</a>
            <a href="#">Booking</a>
          </nav>
        </div>
