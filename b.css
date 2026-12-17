@@ -1,0 +1,732 @@
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: #151515;
+  color: #f8f6f1;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 72px;
+  margin-left: 72px;
+}
+
+.nav {
+  display: flex;
+  gap: 72px;
+  align-items: center;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #f8f6f1;
+}
+
+.nav a.gants {
+  color: orangered;
+}
+
+video {
+  display: block;
+  width: 100%;
+  height: 900px;
+  object-fit: cover;
+}
+
+.hero {
+  position: relative;
+}
+
+.neg {
+  width: 200px;
+  position: absolute;
+  top: 250px;
+  left: 100px;
+}
+
+.tom {
+  font-size: 100px;
+  white-space: nowrap;
+  font-family: "Times New Roman", serif;
+  font-weight: 100;
+}
+
+.jijig {
+  font-size: 35px;
+  white-space: nowrap;
+  position: relative;
+  bottom: 50px;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+}
+
+.zurag img {
+  display: block;
+  width: 85%;
+  margin: 0 auto;
+}
+
+.hoyrdahi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hoyr {
+  font-size: 65px;
+  font-family: "Times New Roman", serif;
+  font-weight: 50;
+}
+
+.hoyrr {
+  font-size: 20px;
+}
+
+.guraw {
+  display: flex;
+  flex-direction: column;
+}
+
+.zuragnuud {
+  display: flex;
+  gap: 30px;
+}
+
+.ehniizurag {
+  height: 377px;
+  width: 608px;
+}
+
+.next {
+  height: 377px;
+  width: 608px;
+}
+
+.test {
+  width: 100%;
+  display: flex;
+  gap: 55px;
+  justify-content: center;
+}
+
+.guraww {
+  font-size: 65px;
+  font-family: "Times New Roman", serif;
+  font-weight: 50;
+}
+
+.guwawww {
+  font-size: 20px;
+}
+
+.textuud {
+  margin-left: 120px;
+}
+
+.jijig_heseg {
+  display: flex;
+}
+
+.ehnii_text {
+  margin-left: 125px;
+  color: #c5b38e;
+}
+
+.next_text {
+  margin-left: 545px;
+  color: #c5b38e;
+}
+
+.tom_text {
+  display: flex;
+}
+
+.tomiin_neg {
+  font-size: 45px;
+  margin-left: 130px;
+  font-family: "Times New Roman", serif;
+  font-weight: 50;
+}
+
+.tomiin_hoyr {
+  font-size: 45px;
+  margin-left: 240px;
+  font-family: "Times New Roman", serif;
+  font-weight: 50;
+}
+
+.tuslah {
+  display: flex;
+  font-size: 20px;
+}
+
+.tuslahiin_neg {
+  margin-left: 130px;
+}
+
+.tuslahiin_hoyr {
+  margin-left: 116px;
+}
+
+.btns {
+  display: flex;
+}
+
+.first {
+  border: 1px solid #c5b38e;
+  text-decoration: none;
+  border-radius: 50px;
+  padding: 15px 30px;
+  width: fit-content;
+  color: #c5b38e;
+  background: transparent;
+  font-size: 24px;
+  margin-left: 140px;
+  margin-top: 50px;
+}
+
+.second {
+  text-decoration: none;
+  border: 1px solid #c5b38e;
+  border-radius: 50px;
+  padding: 15px 30px;
+  width: fit-content;
+  color: #c5b38e;
+  background: transparent;
+  font-size: 24px;
+  margin-left: 470px;
+  margin-top: 50px;
+}
+
+.dorow {
+  display: flex;
+  flex-direction: column;
+}
+
+.suuliinzurag {
+  display: flex;
+  width: 100%;
+  gap: 55px;
+  justify-content: center;
+  align-items: center;
+}
+
+.dorowtext {
+  margin-left: 120px;
+}
+
+.dorwiinneg {
+  font-size: 60px;
+  font-family: "Times New Roman", serif;
+  font-weight: 50;
+}
+
+.dorwiinhoyr {
+  font-size: 20px;
+}
+
+.suuliinneg {
+  height: 377px;
+  width: 608px;
+}
+
+.suuliinhoyr {
+  height: 377px;
+  width: 608px;
+}
+
+.last {
+  font-size: 20px;
+  margin-left: 130px;
+  display: flex;
+  font-family: "Times New Roman", serif;
+  font-weight: 50;
+}
+
+.final {
+  margin-left: 267px;
+}
+
+.hol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  background-color: #383632;
+  width: 100%;
+}
+
+.zurgaa {
+  margin-top: 50px;
+  color: #c9ad83;
+}
+
+.doloo {
+  font-size: 30px;
+  font-family: "Times New Roman", serif;
+  font-weight: 50;
+}
+
+.naim {
+  padding-bottom: 70px;
+}
+
+.footer {
+  width: 100%;
+  background-color: #151515;
+  color: #f8f6f1;
+  padding: 48px 48px 24px;
+  box-sizing: border-box;
+}
+
+.footer-content {
+  min-height: 112px;
+}
+
+.footer-title {
+  margin: 0 0 10px;
+  color: #f8f6f1;
+  font-family: "Times New Roman", serif;
+  font-size: 42px;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.footer-tagline {
+  margin: 0 0 28px;
+  color: #c5b38e;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 48px;
+  margin-bottom: 20px;
+}
+
+.footer-nav a {
+  color: #f8f6f1;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  border-top: 1px solid #77716b;
+  padding-top: 20px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #d7d3cd;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    margin-right: 40px;
+    margin-left: 40px;
+  }
+
+  .nav {
+    gap: 32px;
+  }
+
+  video {
+    height: 600px;
+  }
+
+  .neg {
+    width: auto;
+    top: 160px;
+    right: 45px;
+    left: 45px;
+  }
+
+  .tom {
+    margin-bottom: 60px;
+    font-size: 70px;
+  }
+
+  .jijig {
+    position: static;
+    bottom: auto;
+    font-size: 24px;
+  }
+
+  .hoyrdahi {
+    padding: 60px 40px;
+    text-align: center;
+  }
+
+  .hoyr {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 48px;
+  }
+
+  .hoyrr {
+    margin-top: 0;
+    font-size: 18px;
+  }
+
+  .zurag img {
+    width: 90%;
+  }
+
+  .textuud,
+  .dorowtext {
+    margin-left: 40px;
+  }
+
+  .guraww,
+  .dorwiinneg {
+    margin-bottom: 0;
+    font-size: 48px;
+  }
+
+  .guwawww,
+  .dorwiinhoyr {
+    font-size: 18px;
+  }
+
+  .test {
+    width: auto;
+    gap: 0;
+    justify-content: space-between;
+    margin-right: 40px;
+    margin-left: 40px;
+  }
+
+  .test div {
+    width: 48%;
+  }
+
+  .ehniizurag,
+  .next {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+  }
+
+  .jijig_heseg,
+  .tom_text,
+  .tuslah,
+  .btns {
+    justify-content: space-between;
+    margin-right: 40px;
+    margin-left: 40px;
+  }
+
+  .jijig_heseg {
+    margin-top: 15px;
+  }
+
+  .ehnii_text,
+  .next_text {
+    width: 48%;
+    margin-left: 0;
+  }
+
+  .tomiin_neg,
+  .tomiin_hoyr {
+    width: 48%;
+    margin-top: 18px;
+    margin-bottom: 0;
+    margin-left: 0;
+    font-size: 32px;
+  }
+
+  .tuslah {
+    margin-top: 18px;
+    font-size: 17px;
+  }
+
+  .tuslahiin_neg,
+  .tuslahiin_hoyr {
+    width: 48%;
+    margin-left: 0;
+  }
+
+  .first,
+  .second {
+    width: 40%;
+    margin-top: 35px;
+    margin-left: 0;
+    padding: 12px 20px;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .dorow {
+    margin-top: 80px;
+  }
+
+  .suuliinzurag {
+    width: auto;
+    gap: 0;
+    justify-content: space-between;
+    margin-right: 40px;
+    margin-left: 40px;
+  }
+
+  .suuliinneg,
+  .suuliinhoyr {
+    width: 48%;
+    height: 230px;
+    object-fit: cover;
+  }
+
+  .last {
+    justify-content: space-between;
+    margin-right: 40px;
+    margin-left: 40px;
+    font-size: 17px;
+  }
+
+  .ar,
+  .final {
+    width: 48%;
+  }
+
+  .final {
+    margin-left: 0;
+  }
+
+  .hol {
+    margin-top: 60px;
+  }
+
+  .zurgaa {
+    margin-top: 40px;
+  }
+
+  .doloo {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .naim {
+    padding-bottom: 55px;
+  }
+
+  .footer {
+    padding: 36px 36px 24px;
+  }
+
+  .footer-title {
+    font-size: 38px;
+  }
+
+  .footer-tagline {
+    font-size: 17px;
+  }
+
+  .footer-nav {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    margin-right: 16px;
+    margin-left: 16px;
+  }
+
+  .logo img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .nav a {
+    font-size: 13px;
+  }
+
+  video {
+    height: 500px;
+  }
+
+  .neg {
+    width: auto;
+    top: 250px;
+    right: 20px;
+    left: 20px;
+  }
+
+  .tom {
+    margin: 0;
+    font-size: 48px;
+    white-space: normal;
+    line-height: 1;
+  }
+
+  .jijig {
+    position: static;
+    bottom: auto;
+    margin-top: 20px;
+    font-size: 17px;
+    white-space: normal;
+  }
+
+  .hoyrdahi {
+    padding: 50px 20px;
+  }
+
+  .hoyr,
+  .guraww,
+  .dorwiinneg {
+    font-size: 38px;
+  }
+
+  .hoyrr,
+  .guwawww,
+  .dorwiinhoyr {
+    font-size: 16px;
+  }
+
+  .zurag img {
+    width: 100%;
+  }
+
+  .textuud,
+  .dorowtext {
+    margin-right: 16px;
+    margin-left: 16px;
+  }
+
+  .test,
+  .jijig_heseg,
+  .tom_text,
+  .tuslah,
+  .btns,
+  .suuliinzurag,
+  .last {
+    margin-right: 16px;
+    margin-left: 16px;
+  }
+
+  .ehniizurag,
+  .next,
+  .suuliinneg,
+  .suuliinhoyr {
+    height: 130px;
+  }
+
+  .jijig_heseg {
+    margin-top: 12px;
+  }
+
+  .ehnii_text,
+  .next_text {
+    font-size: 12px;
+  }
+
+  .tomiin_neg,
+  .tomiin_hoyr {
+    margin-top: 12px;
+    font-size: 22px;
+    line-height: 1.1;
+  }
+
+  .tuslah {
+    margin-top: 12px;
+    font-size: 13px;
+  }
+
+  .first,
+  .second {
+    margin-top: 22px;
+    padding: 8px 5px;
+    font-size: 13px;
+  }
+
+  .dorow {
+    margin-top: 60px;
+  }
+
+  .last {
+    font-size: 13px;
+  }
+
+  .lastneg,
+  .final h2 {
+    margin-bottom: 8px;
+    font-size: 22px;
+  }
+
+  .lasthoyr,
+  .finalhoyr {
+    margin-top: 0;
+  }
+
+  .hol {
+    margin-top: 50px;
+  }
+
+  .zurgaa {
+    margin-top: 30px;
+  }
+
+  .doloo {
+    font-size: 18px;
+  }
+
+  .naim {
+    padding-right: 20px;
+    padding-bottom: 40px;
+    padding-left: 20px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .footer {
+    padding: 32px 20px 20px;
+  }
+
+  .footer-title {
+    font-size: 34px;
+  }
+
+  .footer-tagline {
+    font-size: 16px;
+  }
+
+  .footer-nav {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer-nav a {
+    font-size: 14px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+  }
+}
+
+.nav a:hover {
+  color: #c5b38e;
+}
+
+.first:hover,
+.second:hover {
+  background-color: #c5b38e;
+  color: #151515;
+}
+
+.logo img:hover {
+  filter: brightness(1.15);
+}
