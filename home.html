@@ -5,6 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home - Brick Hotel</title>
     <link rel="stylesheet" href="home_style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.30/dist/lenis.css" />
+
+    <script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
+
+    <script>
+      const lenis = new Lenis({
+        autoRaf: true,
+        lerp: 0.03,
+        smoothWheel: true,
+        wheelMultiplier: 0.8,
+        anchors: true
+      });
+    </script>
   </head>
   <body>
 
