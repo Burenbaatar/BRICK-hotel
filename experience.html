@@ -8,6 +8,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=DM+Sans:wght@300;500&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="experience.css">
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.30/dist/lenis.css">
+
+<script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
+
+<script>
+    const lenis = new Lenis({
+        autoRaf: true,
+        lerp: 0.03,
+        smoothWheel: true,
+        wheelMultiplier: 0.8
+    });
+</script>
 </head>
 <body>
 
@@ -36,7 +48,7 @@
         </div>
 
         <a href="#scrolldono" class="guilgeh">Scroll</a>
-    </div>
+    </div> 
 
     <div class="section1" id="scrolldono">
         <h2 class="sectionh1">Where Nature Meets Luxury</h2>
@@ -56,7 +68,7 @@
         <div class="egnee esreg">
             <div class="ug">
                 <span class="dugaar">02</span>
-                <h3>Spa &amp; Wellness</h3>
+                <h3>Spa & Wellness</h3>
                 <p>Slow down with a peaceful wellness ritual.</p>
             </div>
             <div class="media">
@@ -99,33 +111,33 @@
 
         <div class="gallery">
             <div class="mor">
-                <figure class="video">
+                <div class="video">
                     <video src="video/gallery-1.mp4" autoplay muted loop playsinline></video>
-                    <figcaption>Beach Club</figcaption>
-                </figure>
-                <figure class="video">
+                    <p>Beach Club</p>
+                </div>
+                <div class="video">
                     <video src="video/gallery-2.mp4" autoplay muted loop playsinline></video>
-                    <figcaption>Pool Deck</figcaption>
-                </figure>
-                <figure class="video">
+                    <p>Pool Deck</p>
+                </div>
+                <div class="video">
                     <video src="video/gallery-3.mp4" autoplay muted loop playsinline></video>
-                    <figcaption>Sunset Terrace</figcaption>
-                </figure>
+                    <p>Sunset Terrace</p>
+                </div>
             </div>
 
             <div class="mor">
-                <figure class="video">
+                <div class="video">
                     <video src="video/gallery-4.mp4" autoplay muted loop playsinline></video>
-                    <figcaption>Suite Lounge</figcaption>
-                </figure>
-                <figure class="video">
+                    <p>Suite Lounge</p>
+                </div>
+                <div class="video">
                     <video src="video/spa.mp4" autoplay muted loop playsinline></video>
-                    <figcaption>Spa Ritual</figcaption>
-                </figure>
-                <figure class="video">
+                    <p>Spa Ritual</p>
+                </div>
+                <div class="video">
                     <video src="video/gallery-6.mp4" autoplay muted loop playsinline></video>
-                    <figcaption>Rainforest Trails</figcaption>
-                </figure>
+                    <p>Rainforest Trails</p>
+                </div>
             </div>
         </div>
     </div>
