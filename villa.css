@@ -30,7 +30,7 @@ body {
     font-size: 20px;
 }
 .nav a.aa{
-    color: orange;
+    color: rgb(187, 109, 9);
 }
 .video{
     border: black;
@@ -280,5 +280,252 @@ body {
         background: linear-gradient(90deg, rgba(18, 13, 9, 0.5), rgba(18, 13, 9, 0.18) 75%, transparent);
     }
 }
+/* ############################3 */
 
+/* Tablet layout */
+@media (max-width: 900px) {
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
 
+    .navbar {
+        margin: 0 32px;
+    }
+
+    .nav {
+        gap: 22px;
+    }
+
+    .nav a {
+        font-size: 17px;
+    }
+
+    .rooms {
+        width: calc(100% - 64px);
+        margin: 32px auto;
+    }
+
+    .room,
+    .uruu3,
+    .uruu4 {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        margin-bottom: 48px;
+    }
+
+    .room-img,
+    .uruu3 img,
+    .uruu4 .zurag,
+    .zurag {
+        display: block;
+        width: 100%;
+        height: clamp(260px, 48vw, 390px);
+        padding: 0;
+    }
+
+    .room-text,
+    .uruu-text,
+    .uruu-text4 {
+        width: 100%;
+    }
+
+    .grey {
+        width: 100%;
+        height: auto;
+        min-height: 280px;
+        padding: 36px 24px;
+        box-sizing: border-box;
+    }
+
+    .saaral {
+        text-align: center;
+    }
+
+    .doodtext {
+        padding: 32px;
+    }
+}
+
+/* Phone layout */
+@media (max-width: 640px) {
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        margin: 0;
+        padding: 10px 16px 18px;
+    }
+
+    .logo img {
+        display: block;
+        width: 62px;
+        height: 62px;
+        object-fit: contain;
+    }
+
+    .nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+    }
+
+    .nav a {
+        font-size: 14px;
+    }
+
+    .video-hero {
+        height: clamp(290px, 88vw, 400px);
+    }
+
+    .video-hero .texn {
+        padding: 0 20px;
+    }
+
+    .texn-text h3 {
+        font-size: 8px;
+        margin-bottom: 10px;
+    }
+
+    .texn-text h1 {
+        font-size: clamp(38px, 11vw, 54px);
+    }
+
+    .texn-text h2 {
+        max-width: 330px;
+        font-size: 13px;
+    }
+
+    .text {
+        padding: 28px 20px 0;
+    }
+
+    .text h1 {
+        font-size: clamp(28px, 8vw, 38px);
+        margin-bottom: 12px;
+    }
+
+    .text h3 {
+        font-size: 18px;
+    }
+
+    .text h5 {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .rooms {
+        width: calc(100% - 40px);
+        margin: 28px auto;
+    }
+
+    .room,
+    .uruu3,
+    .uruu4 {
+        gap: 16px;
+        margin-bottom: 38px;
+    }
+
+    .room-img,
+    .uruu3 img,
+    .uruu4 .zurag,
+    .zurag {
+        height: clamp(210px, 62vw, 300px);
+        border-radius: 22px;
+    }
+
+    .room-text h3,
+    .uruu-text h3,
+    .uruu-text4 h3 {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .room-text h2,
+    .uruu-text h2,
+    .uruu-text4 h2 {
+        font-size: 25px;
+        line-height: 1.2;
+    }
+
+    .room-text button,
+    .uruu-text button,
+    .uruu-text4 button {
+        width: min(100%, 200px);
+        padding: 13px 16px;
+    }
+
+    .grey {
+        min-height: 0;
+        padding: 36px 20px;
+    }
+
+    .saaral h1,
+    .doodtext h1 {
+        font-size: clamp(26px, 7vw, 34px);
+        text-align: center;
+    }
+
+    .saaral h4 {
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .grey button {
+        max-width: 100%;
+    }
+
+    .doodtext {
+        padding: 28px 20px;
+        text-align: center;
+    }
+
+    .doodtext h3 {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}
+
+/* Fixed button for returning to the top of the page */
+.back-to-top {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid rgba(201, 173, 131, 0.8);
+    border-radius: 50%;
+    background: #c9ad83;
+    color: #171513;
+    font-size: 30px;
+    line-height: 1;
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.back-to-top:hover {
+    transform: translateY(-4px);
+    background: #ddc49e;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+    .back-to-top {
+        right: 18px;
+        bottom: 18px;
+        width: 46px;
+        height: 46px;
+        font-size: 26px;
+    }
+}

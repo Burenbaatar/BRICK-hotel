@@ -20,20 +20,20 @@
         });
     </script>
 </head>
-<body>
+<body id="top">
     <div class="navbar">
         <div class="logo">
             <img src="/img/Champagne Gold Brick Hotel Logo.png" width="84px" height="84px">
         </div>
         <div class="nav">
             <a href="home.html">Home</a>
-            <a href="Rooms.html">Rooms</a>
+            <a class="aa" href="Rooms.html">Rooms</a>
             <a href="experience.html">Expereince</a>
             <a class="aa" href="#" class="about">About Us</a>
         </div>
     </div>
     <div class="video-hero">
-        <video src="/img/13413453_3840_2160_30fps.mp4" autoplay loop muted playsinline class="video"></video>
+        <video src="/img/5744429-uhd_3840_2160_30fps (1).mp4" autoplay loop muted playsinline class="video"></video>
         <div class="texn">
             <div class="texn-text">
                 <h3>THE ART OF REST</h3>
@@ -112,10 +112,28 @@
                 <h3>Complimentary Wi-Fi · Air conditioning · Private bathroom · Hotel amenities</h3>
             </div>
         </div>
+    <a class="back-to-top" href="#top" aria-label="Дээш буцах" title="Дээш буцах">↑</a>
     <script>
         (() => {
 
             const root = document.documentElement;
+
+            const backToTop = document.querySelector(".back-to-top");
+            if (backToTop) {
+                backToTop.addEventListener("click", (event) => {
+                    event.preventDefault();
+
+                    const reduceMotion = window.matchMedia(
+                        "(prefers-reduced-motion: reduce)"
+                    ).matches;
+
+                    lenis.scrollTo("#top", {
+                        duration: reduceMotion ? 0 : 1.8,
+                        immediate: reduceMotion,
+                        easing: (progress) => 1 - Math.pow(1 - progress, 3)
+                    });
+                });
+            }
 
             /* Давхар ажиллахаас хамгаалах */
 
