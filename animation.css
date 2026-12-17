@@ -1,0 +1,344 @@
+/* ==========================================
+   BRICK HOTEL — EDITORIAL & STAGGERED REVEAL
+========================================== */
+
+:root {
+    --gold: #c9ad83;
+    --motion-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* ===== NAVBAR INTRO ===== */
+
+.brick-motion-ready .navbar {
+    animation: navbarIntro 2.2s var(--motion-ease) both;
+}
+
+@keyframes navbarIntro {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== HERO VIDEO REVEAL ===== */
+
+.brick-motion-ready .video {
+    animation: videoReveal 3.5s var(--motion-ease) both;
+}
+
+@keyframes videoReveal {
+    from {
+        opacity: 0;
+        clip-path: inset(0 50% 0 50%);
+        scale: 1.04;
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(0);
+        scale: 1;
+    }
+}
+
+/* ===== EDITORIAL HERO TEXT ===== */
+
+.brick-motion-ready .texn-text h3,
+.brick-motion-ready .texn-text h1,
+.brick-motion-ready .texn-text h2 {
+    animation: editorialText 2.4s var(--motion-ease) both;
+}
+
+.brick-motion-ready .texn-text h3 {
+    animation-delay: 0.7s;
+}
+
+.brick-motion-ready .texn-text h1 {
+    animation-delay: 1s;
+}
+
+.brick-motion-ready .texn-text h2 {
+    animation-delay: 1.3s;
+}
+
+@keyframes editorialText {
+    from {
+        opacity: 0;
+        clip-path: inset(100% 0 0 0);
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(0);
+        transform: translateY(0);
+    }
+}
+
+/* ===== ROOM IMAGE REVEAL ===== */
+
+.brick-image {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+    scale: 1.035;
+
+    transition:
+        opacity 2s var(--motion-ease),
+        clip-path 3s var(--motion-ease),
+        scale 3.2s var(--motion-ease),
+        filter 1.2s ease;
+}
+
+/* Баруун талаас нээгдэх зураг */
+
+.brick-image-right {
+    clip-path: inset(0 0 0 100%);
+}
+
+/* Scroll хийхэд ажиллана */
+
+.brick-image.brick-visible {
+    opacity: 1;
+    clip-path: inset(0);
+    scale: 1;
+}
+
+/* ===== STAGGERED ROOM TEXT ===== */
+
+.brick-copy {
+    opacity: 0;
+    translate: 0 35px;
+
+    transition:
+        opacity 2s var(--motion-ease),
+        translate 2.5s var(--motion-ease);
+
+    transition-delay: 0.6s;
+}
+
+.brick-copy.brick-visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+/* ===== ТЕКСТҮҮД ДАРААЛЛААРАА ГАРАХ ===== */
+
+.brick-copy > * {
+    opacity: 0;
+    translate: 0 20px;
+
+    transition:
+        opacity 1.8s var(--motion-ease),
+        translate 2s var(--motion-ease);
+}
+
+.brick-copy.brick-visible > * {
+    opacity: 1;
+    translate: 0 0;
+}
+
+.brick-copy > :nth-child(1) {
+    transition-delay: 0.65s;
+}
+
+.brick-copy > :nth-child(2) {
+    transition-delay: 0.85s;
+}
+
+.brick-copy > :nth-child(3) {
+    transition-delay: 1.05s;
+}
+
+.brick-copy > :nth-child(4) {
+    transition-delay: 1.25s;
+}
+
+/* ===== OTHER SECTIONS ===== */
+
+.brick-section {
+    opacity: 0;
+    translate: 0 30px;
+
+    transition:
+        opacity 2s var(--motion-ease),
+        translate 2.6s var(--motion-ease);
+}
+
+.brick-section.brick-visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+/* ===== IMAGE HOVER ===== */
+
+@media (hover: hover) {
+
+    .brick-image.brick-visible:hover {
+        scale: 1.025;
+        filter: brightness(1.08);
+    }
+
+}
+
+/* ===== NAVBAR HOVER ===== */
+
+.nav a {
+    position: relative;
+    transition: color 0.7s ease;
+}
+
+.nav a::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 100%;
+    height: 1px;
+
+    background: var(--gold);
+
+    transform: scaleX(0);
+    transform-origin: right;
+
+    transition: transform 0.9s var(--motion-ease);
+}
+
+.nav a:hover {
+    color: var(--gold);
+}
+
+.nav a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* ===== BUTTON HOVER ===== */
+
+button {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    transition:
+        transform 0.8s var(--motion-ease),
+        background 0.8s ease,
+        color 0.8s ease,
+        box-shadow 0.8s ease;
+}
+
+button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, 0.2),
+        transparent
+    );
+
+    transform: translateX(-120%);
+
+    transition: transform 1.2s var(--motion-ease);
+}
+
+button:hover::after {
+    transform: translateX(120%);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+
+    .brick-image,
+    .brick-image-right {
+        clip-path: inset(100% 0 0 0);
+    }
+
+    .brick-image.brick-visible {
+        clip-path: inset(0);
+    }
+
+    .brick-copy {
+        translate: 0 20px;
+    }
+
+}
+
+/* ===== REDUCED MOTION ===== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .brick-image,
+    .brick-copy,
+    .brick-copy > *,
+    .brick-section {
+        opacity: 1;
+        translate: none;
+        scale: 1;
+        clip-path: none;
+        transition: none;
+    }
+
+    .brick-motion-ready .navbar,
+    .brick-motion-ready .video,
+    .brick-motion-ready .texn-text h1,
+    .brick-motion-ready .texn-text h2,
+    .brick-motion-ready .texn-text h3 {
+        animation: none;
+    }
+
+    button,
+    button::after,
+    .nav a,
+    .nav a::after {
+        transition: none;
+    }
+
+}
+/* Буцаад хураагдах animation */
+
+.brick-image:not(.brick-visible) {
+    transition-duration: 1.5s, 2s, 2s, 1s;
+}
+
+.brick-copy:not(.brick-visible),
+.brick-copy:not(.brick-visible) > * {
+    transition-delay: 0s;
+    transition-duration: 1s, 1.5s;
+}
+.doodhar .doodtext {
+    opacity: 1;
+    translate: none;
+    transform: none;
+    transition: none;
+}
