@@ -36,6 +36,48 @@ video
     object-fit: cover;
 }
 
+body::before,
+body::after
+{
+    content: "";
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+body::before
+{
+    z-index: 200;
+    background-color: #151515;
+    animation: curtain-up 1s cubic-bezier(0.22, 0.8, 0.24, 1) 1s both;
+}
+
+body::after
+{
+    z-index: 201;
+    background-image: url("../img/Champagne Gold Brick Hotel Logo.png");
+    background-position: center;
+    background-size: 120px;
+    background-repeat: no-repeat;
+    animation: intro-logo 1.4s cubic-bezier(0.22, 0.8, 0.24, 1) both;
+}
+
+.progress
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 60;
+    height: 2px;
+    background: linear-gradient(to right, #C9A96E, #f1dcae);
+    transform-origin: left;
+    scale: 0 1;
+}
+
 .navbar
 {
     position: sticky;
@@ -412,6 +454,7 @@ video
     align-items: center;
     gap: clamp(24px, 3vw, 44px);
     margin-top: clamp(56px, 7vw, 96px);
+    view-timeline-name: --oroo;
 }
 
 .oroo1
@@ -429,6 +472,30 @@ video
     overflow: clip;
     isolation: isolate;
     border-radius: 2px;
+}
+
+.media video,
+.oroo1 video
+{
+    transition: transform 1.4s cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+.egnee:hover .media video,
+.oroo:hover .oroo1 video
+{
+    transform: scale(1.06);
+}
+
+.egnee h3,
+.oroo h3
+{
+    transition: color 0.5s;
+}
+
+.egnee:hover h3,
+.oroo:hover h3
+{
+    color: #C9A96E;
 }
 
 
@@ -452,8 +519,36 @@ video
 .khoyr,
 .hondlonug3
 {
-    padding-top: 16px;
-    border-top: 1px solid rgb(248 246 241 / 0.25);
+    position: relative;
+    padding-top: 17px;
+}
+
+.ekhnii::before,
+.khoyr::before,
+.hondlonug3::before
+{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: rgb(248 246 241 / 0.25);
+    transform-origin: left;
+}
+
+.ekhnii h3,
+.khoyr h3,
+.hondlonug3 h3
+{
+    transition: color 0.5s;
+}
+
+.ekhnii:hover h3,
+.khoyr:hover h3,
+.hondlonug3:hover h3
+{
+    color: #C9A96E;
 }
 
 .tdugaar,
@@ -571,6 +666,29 @@ video
 .deeshee:hover span
 {
     translate: 0 -4px;
+}
+
+@media (min-width: 601px)
+{
+    .nav a
+    {
+        animation: fade-down 0.8s cubic-bezier(0.22, 0.8, 0.24, 1) 1.6s both;
+    }
+
+    .nav a:nth-child(2)
+    {
+        animation-delay: 1.68s;
+    }
+
+    .nav a:nth-child(3)
+    {
+        animation-delay: 1.76s;
+    }
+
+    .nav a:nth-child(4)
+    {
+        animation-delay: 1.84s;
+    }
 }
 
 @media (max-width: 900px)
@@ -696,6 +814,179 @@ video
 
 @supports (animation-timeline: view())
 {
+    .progress
+    {
+        animation: grow-x linear both;
+        animation-timeline: scroll(root);
+    }
+
+    .navbar
+    {
+        animation: drop-in 1s cubic-bezier(0.22, 0.8, 0.24, 1) 1.2s both, nav-glass linear both;
+        animation-timeline: auto, scroll(root);
+        animation-range: normal, 0px 200px;
+    }
+
+    .logo img
+    {
+        animation: logo-shrink linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0px 200px;
+    }
+
+    .mainvideo
+    {
+        animation: hero-zoom 2.8s cubic-bezier(0.22, 0.8, 0.24, 1) 0.9s both, hero-drift linear both;
+        animation-timeline: auto, scroll(root);
+        animation-range: normal, 0px 100vh;
+    }
+
+    .words
+    {
+        animation: hero-out linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0px 70vh;
+    }
+
+    .media
+    {
+        animation: wipe-right linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+    }
+
+    .oroo1
+    {
+        animation: wipe-left linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+    }
+
+    .media video,
+    .oroo1 video
+    {
+        animation: media-zoom linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 50%;
+    }
+
+    .egnee .dugaar
+    {
+        animation: slide-from-right linear both;
+        animation-timeline: --egnee;
+        animation-range: entry 25% cover 40%;
+    }
+
+    .egnee h3
+    {
+        animation: slide-from-right linear both;
+        animation-timeline: --egnee;
+        animation-range: entry 35% cover 45%;
+    }
+
+    .egnee p
+    {
+        animation: slide-from-right linear both;
+        animation-timeline: --egnee;
+        animation-range: entry 45% cover 50%;
+    }
+
+    .oroo .dugaar
+    {
+        animation: slide-from-left linear both;
+        animation-timeline: --oroo;
+        animation-range: entry 25% cover 40%;
+    }
+
+    .oroo h3
+    {
+        animation: slide-from-left linear both;
+        animation-timeline: --oroo;
+        animation-range: entry 35% cover 45%;
+    }
+
+    .oroo p
+    {
+        animation: slide-from-left linear both;
+        animation-timeline: --oroo;
+        animation-range: entry 45% cover 50%;
+    }
+
+    .mid
+    {
+        animation: panel-open linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 40%;
+    }
+
+    .mid .dugaar
+    {
+        animation: rise linear both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 30%;
+    }
+
+    .mid h3
+    {
+        animation: word-in linear both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 40%;
+    }
+
+    .mid p
+    {
+        animation: rise linear both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 45%;
+    }
+
+    .hondlonug .dugaar,
+    .hondlonug .ug h3,
+    .hondlonug .ug p
+    {
+        animation: rise linear both;
+        animation-timeline: view();
+        animation-range: entry 20% cover 30%;
+    }
+
+    .ekhnii,
+    .khoyr,
+    .hondlonug3
+    {
+        animation: rise linear both;
+        animation-timeline: view();
+        animation-range: entry 10% cover 30%;
+    }
+
+    .khoyr
+    {
+        animation-range: entry 30% cover 35%;
+    }
+
+    .hondlonug3
+    {
+        animation-range: entry 50% cover 40%;
+    }
+
+    .ekhnii::before,
+    .khoyr::before,
+    .hondlonug3::before
+    {
+        animation: grow-x linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 30%;
+    }
+
+    .khoyr::before
+    {
+        animation-range: entry 20% cover 35%;
+    }
+
+    .hondlonug3::before
+    {
+        animation-range: entry 40% cover 40%;
+    }
+
     .footer h2,
     .uria,
     .last
@@ -710,6 +1001,21 @@ video
         animation: grow-x linear both;
         animation-timeline: view();
         animation-range: entry 0% entry 100%;
+    }
+
+    @media (max-width: 900px)
+    {
+        .egnee .dugaar,
+        .egnee h3,
+        .egnee p,
+        .oroo .dugaar,
+        .oroo h3,
+        .oroo p
+        {
+            animation-name: slide-up;
+            animation-timeline: view();
+            animation-range: entry 0% cover 30%;
+        }
     }
 }
 
@@ -735,12 +1041,163 @@ video
     }
 }
 
+@keyframes curtain-up
+{
+    to
+    {
+        translate: 0 -100%;
+    }
+}
+
+@keyframes intro-logo
+{
+    0%
+    {
+        opacity: 0;
+        scale: 0.8;
+        filter: blur(6px);
+    }
+    40%, 70%
+    {
+        opacity: 1;
+        scale: 1;
+        filter: blur(0);
+    }
+    100%
+    {
+        opacity: 0;
+        scale: 1.08;
+        filter: blur(6px);
+    }
+}
+
 @keyframes drop-in
 {
     from
     {
         opacity: 0;
         translate: 0 -100%;
+    }
+}
+
+@keyframes fade-down
+{
+    from
+    {
+        opacity: 0;
+        translate: 0 -10px;
+    }
+}
+
+@keyframes nav-glass
+{
+    to
+    {
+        padding-top: 8px;
+        padding-bottom: 8px;
+        background-color: rgb(21 21 21 / 0.7);
+        -webkit-backdrop-filter: blur(18px) saturate(140%);
+        backdrop-filter: blur(18px) saturate(140%);
+        box-shadow: 0 1px 0 rgb(248 246 241 / 0.14);
+    }
+}
+
+@keyframes logo-shrink
+{
+    to
+    {
+        width: 44px;
+    }
+}
+
+@keyframes hero-drift
+{
+    to
+    {
+        translate: 0 22%;
+    }
+}
+
+@keyframes hero-out
+{
+    to
+    {
+        opacity: 0;
+        translate: 0 -80px;
+    }
+}
+
+@keyframes media-zoom
+{
+    from
+    {
+        scale: 1.35;
+    }
+}
+
+@keyframes wipe-right
+{
+    from
+    {
+        clip-path: inset(0 100% 0 0);
+    }
+    to
+    {
+        clip-path: inset(0);
+    }
+}
+
+@keyframes wipe-left
+{
+    from
+    {
+        clip-path: inset(0 0 0 100%);
+    }
+    to
+    {
+        clip-path: inset(0);
+    }
+}
+
+@keyframes panel-open
+{
+    from
+    {
+        clip-path: inset(12% 10% 12% 10%);
+    }
+    to
+    {
+        clip-path: inset(0);
+    }
+}
+
+@keyframes slide-from-right
+{
+    from
+    {
+        opacity: 0;
+        translate: 48px 0;
+        filter: blur(6px);
+    }
+}
+
+@keyframes slide-from-left
+{
+    from
+    {
+        opacity: 0;
+        translate: -48px 0;
+        filter: blur(6px);
+    }
+}
+
+@keyframes slide-up
+{
+    from
+    {
+        opacity: 0;
+        translate: 0 28px;
+        filter: blur(6px);
     }
 }
 
