@@ -196,34 +196,29 @@ body {
 
 .nav a {
     position: relative;
-    transition: color 0.7s ease;
+    transition: color 0.4s;
 }
 
 .nav a::after {
     content: "";
     position: absolute;
-
     left: 0;
-    bottom: -8px;
-
-    width: 100%;
+    right: 0;
+    bottom: 0;
     height: 1px;
-
-    background: var(--gold);
-
-    transform: scaleX(0);
-    transform-origin: right;
-
-    transition: transform 0.9s var(--motion-ease);
+    background-color: currentColor;
+    transform-origin: left;
+    scale: 0 1;
+    transition: scale 0.5s cubic-bezier(0.22, 0.8, 0.24, 1);
 }
 
 .nav a:hover {
-    color: var(--gold);
+    color: #C9A96E;
 }
 
-.nav a:hover::after {
-    transform: scaleX(1);
-    transform-origin: left;
+.nav a:hover::after,
+.nav a.aa::after {
+    scale: 1 1;
 }
 
 /* ===== BUTTON HOVER ===== */

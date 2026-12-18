@@ -641,6 +641,7 @@
       z-index: 1100;
       flex-direction: column;
       justify-content: center;
+      align-items: center;
       gap: 30px;
       background-color: #151515;
       opacity: 0;
@@ -907,7 +908,7 @@
   }
 
   .navbar {
-    animation: navigation-unfold 0.9s cubic-bezier(0.16, 1, 0.3, 1) 1.08s both;
+    animation: navigation-unfold 0.9s cubic-bezier(0.16, 1, 0.3, 1) 1.08s backwards;
     transform-origin: top center;
   }
 

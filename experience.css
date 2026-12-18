@@ -295,7 +295,7 @@ body::after
     rotate: -45deg;
 }
 
-@media (max-width: 560px)
+@media (max-width: 600px)
 {
     body:has(.tses:checked)
     {
@@ -1223,7 +1223,7 @@ body::after
     }
 }
 
-@media (max-width: 560px)
+@media (max-width: 600px)
 {
     .gallery
     {
@@ -1362,7 +1362,7 @@ body::after
     translate: 0 -4px;
 }
 
-@media (max-width: 560px)
+@media (max-width: 600px)
 {
     .footer-dood
     {
