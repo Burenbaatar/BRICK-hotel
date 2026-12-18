@@ -18,7 +18,7 @@ body {
 /* ===== NAVBAR INTRO ===== */
 
 .brick-motion-ready .navbar {
-    animation: navbarIntro 2.2s var(--motion-ease) both;
+    animation: navbarIntro 2.2s var(--motion-ease) backwards;
 }
 
 @keyframes navbarIntro {
