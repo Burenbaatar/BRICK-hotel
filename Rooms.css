@@ -30,7 +30,7 @@ body {
 /* ===== NAVBAR ===== */
 
 .brick-motion-ready .navbar {
-    animation: navbarReveal 1.8s var(--ease) both;
+    animation: navbarReveal 1.8s var(--ease) backwards;
 }
 
 @keyframes navbarReveal {
