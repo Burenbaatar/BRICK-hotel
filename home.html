@@ -23,6 +23,12 @@
   </head>
   <body>
 
+    <div class="intro-curtain" aria-hidden="true">
+      <span class="intro-panel intro-panel-left"></span>
+      <span class="intro-panel intro-panel-right"></span>
+      <span class="intro-wordmark">BRICK HOTEL</span>
+    </div>
+
 <!-- ehniii heseg -->
     <div class="navbar">
       <div class="logo">
@@ -48,7 +54,10 @@
         playsinline
       ></video>
       <div class="neg">
-        <h1 class="tom">Luxury, in its<br />natural form.</h1>
+        <h1 class="tom">
+          <span class="hero-line">Luxury, in its</span><br />
+          <span class="hero-line">natural form.</span>
+        </h1>
         <p class="jijig">Discover a place where every moment feel timeless.</p>
       </div>
       <div class="scroll-hint" aria-hidden="true">
@@ -95,7 +104,7 @@
         <div class="ehnii_text">
             85 m<sup>2</sup> / Twin beds
         </div>
-        
+
         <div class="next_text">
             335 m<sup>2</sup> / Private pool
         </div>
@@ -142,7 +151,7 @@
       <div class="last reveal reveal-delay-2">
         <div class="ar">
           <h2 class="lastneg">
-            Restaurant
+            Restauran
           </h2>
           <p class="lasthoyr">
             Discover thoughtful dining and relaxed evenings.
@@ -201,12 +210,12 @@
          document.documentElement.classList.add("motion-ready");
 
          const revealObserver = new IntersectionObserver(
-           (entries, observer) => {
+           (entries) => {
              entries.forEach((entry) => {
-               if (!entry.isIntersecting) return;
-
-               entry.target.classList.add("is-visible");
-               observer.unobserve(entry.target);
+               entry.target.classList.toggle(
+                 "is-visible",
+                 entry.isIntersecting
+               );
              });
            },
            {
