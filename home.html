@@ -10,13 +10,15 @@
     <script src="https://unpkg.com/lenis@1.3.30/dist/lenis.min.js"></script>
 
     <script>
-      const lenis = new Lenis({
-        autoRaf: true,
-        lerp: 0.03,
-        smoothWheel: true,
-        wheelMultiplier: 0.8,
-        anchors: true
-      });
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const lenis = new Lenis({
+          autoRaf: true,
+          lerp: 0.03,
+          smoothWheel: true,
+          wheelMultiplier: 0.8,
+          anchors: true
+        });
+      }
     </script>
   </head>
   <body>
@@ -38,40 +40,50 @@
       </div>
     </div>
     <div class="hero">
-      <video src="video/Brick_Hotel_Brown_Hero.mp4" autoplay muted loop></video>
+      <video
+        src="video/Brick_Hotel_Brown_Hero.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+      ></video>
       <div class="neg">
         <h1 class="tom">Luxury, in its<br />natural form.</h1>
         <p class="jijig">Discover a place where every moment feel timeless.</p>
       </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-label">Scroll</span>
+      </div>
     </div>
     <!-- 2dahi nuur  -->
     <div class="hoyrdahi">
-      <h2 class="hoyr">A sanctuary away from the ordinary.</h2>
-      <p class="hoyrr">
+      <h2 class="hoyr reveal">A sanctuary away from the ordinary.</h2>
+      <p class="hoyrr reveal reveal-delay-1">
         Inspired by the warmth of brick, the calm of nature and the beauty of
         slowing down.
       </p>
-      <div class="zurag">
+      <div class="zurag reveal reveal-media reveal-delay-2">
         <img src="img/hotel_4k.png" />
       </div>
     </div>
     <!-- 3dahi nuur -->
     <div class="guraw">
-        <div class="textuud">
+        <div class="textuud reveal">
         <h2 class="guraww">Rest beautifully</h2>
         <p class="guwawww">
             Thoughtfully designed rooms and villas, made for moments of calm.
         </p>
         </div>
       <div class="test">
-        <div>
+        <div class="room-media reveal reveal-media reveal-left">
           <img
             src="img/ChatGPT Image Dec 14, 2026, 01_43_41 PM-1.png"
             alt=""
             class="ehniizurag"
           />
         </div>
-        <div>
+        <div class="room-media reveal reveal-media reveal-right reveal-delay-1">
           <img
             src="img/ChatGPT Image Dec 14, 2026, 01_43_42 PM-2.png"
             alt=""
@@ -79,7 +91,7 @@
           />
         </div>
       </div>
-      <div class="jijig_heseg">
+      <div class="jijig_heseg reveal">
         <div class="ehnii_text">
             85 m<sup>2</sup> / Twin beds
         </div>
@@ -88,7 +100,7 @@
             335 m<sup>2</sup> / Private pool
         </div>
       </div>
-      <div class="tom_text">
+      <div class="tom_text reveal reveal-delay-1">
         <h3 class="tomiin_neg">
             Superior Garden House
         </h3>
@@ -96,7 +108,7 @@
             Royal Pool Villa
         </h3>
       </div>
-      <div class="tuslah">
+      <div class="tuslah reveal reveal-delay-2">
         <div class="tuslahiin_neg">
             A generous garden retreat with private bathroom, bathtub and Wi-Fi.
         </div>
@@ -104,14 +116,14 @@
             A spacious hideaway for an unforgettable escape.
         </div>
       </div>
-      <div class="btns">
+      <div class="btns reveal reveal-delay-3">
         <a href="#" class="first">Explore Room</a>
         <a href="#" class="second">Explore Room</a>
       </div>
     </div>
     <!-- 4deh nuur -->
      <div class="dorow">
-      <div class="dorowtext">
+      <div class="dorowtext reveal">
         <h1 class="dorwiinneg">
           The Art of Escape
         </h1>
@@ -120,10 +132,14 @@
         </p>
       </div>
       <div class="suuliinzurag">
-        <img src="img/Sunset Dining by the Infinity Pool-1.png" alt="" class="suuliinneg">
-        <img src="img/Tropical Open-Air Spa Retreat-2.png" alt="" class="suuliinhoyr"> 
+        <div class="experience-media reveal reveal-media reveal-left">
+          <img src="img/Sunset Dining by the Infinity Pool-1.png" alt="" class="suuliinneg">
+        </div>
+        <div class="experience-media reveal reveal-media reveal-right reveal-delay-1">
+          <img src="img/Tropical Open-Air Spa Retreat-2.png" alt="" class="suuliinhoyr">
+        </div>
       </div>
-      <div class="last"> 
+      <div class="last reveal reveal-delay-2">
         <div class="ar">
           <h2 class="lastneg">
             Restaurant
@@ -133,7 +149,7 @@
           </p>
         </div>
         <div class="final">
-          <h2 finalneg>
+          <h2 class="finalneg">
             Spa & Wellness
           </h2>
           <p class="finalhoyr">
@@ -143,20 +159,20 @@
       </div>
      </div>
     <div class="hol">
-      <div class="zurgaa">
+      <div class="zurgaa reveal">
         <p>Find Your Quiet</p>
       </div>
-      <div class="doloo">
+      <div class="doloo reveal reveal-delay-1">
         <h1>Make time for yourself</h1>
       </div>
-      <div class="naim">
+      <div class="naim reveal reveal-delay-2">
         <p>A place to slow down, reconnent and simply be.</p>
       </div>
 
 
      </div>
      <footer class="footer">
-       <div class="footer-content">
+       <div class="footer-content reveal">
          <h1 class="footer-title">BRICK Hotel</h1>
          <p class="footer-tagline">A quieter kind of luxury.</p>
          <nav class="footer-nav" aria-label="Footer navigation">
@@ -166,10 +182,42 @@
            <a href="#">Booking</a>
          </nav>
        </div>
-       <div class="footer-bottom">
+       <div class="footer-bottom reveal reveal-delay-1">
          <p>&copy; BRICK Hotel &middot; Concept resort website</p>
        </div>
      </footer>
+     <script>
+       (() => {
+         const revealItems = document.querySelectorAll(".reveal");
+         const reduceMotion = window.matchMedia(
+           "(prefers-reduced-motion: reduce)"
+         ).matches;
+
+         if (reduceMotion || !("IntersectionObserver" in window)) {
+           revealItems.forEach((item) => item.classList.add("is-visible"));
+           return;
+         }
+
+         document.documentElement.classList.add("motion-ready");
+
+         const revealObserver = new IntersectionObserver(
+           (entries, observer) => {
+             entries.forEach((entry) => {
+               if (!entry.isIntersecting) return;
+
+               entry.target.classList.add("is-visible");
+               observer.unobserve(entry.target);
+             });
+           },
+           {
+             threshold: 0.14,
+             rootMargin: "0px 0px -8% 0px"
+           }
+         );
+
+         revealItems.forEach((item) => revealObserver.observe(item));
+       })();
+     </script>
   </body>
 </html>
 
